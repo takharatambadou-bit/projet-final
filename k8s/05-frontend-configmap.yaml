@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-config
+  namespace: projet-final
+data:
+  PORT: "8080"
+  # Nom du Service backend, résolu via le DNS interne du cluster
+  # (format court, valide car frontend et backend sont dans le même namespace)
+  BACKEND_URL: "http://backend-service:3001"
